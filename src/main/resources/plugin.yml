@@ -1,0 +1,4 @@
+name: CTFpluginmc
+version: 1.0.0
+main: io.github.julienledoux147.ctf.CTF
+api-version: '26.2'
